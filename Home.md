@@ -1,2 +1,4 @@
 Welcome to the HybridFrameWork wiki!
-![Hybrid Fraamework](C:\Users\THOTA\Downloads\hdd.png)
+
+
+![](http://www.automationrepository.com/wordpress/wp-content/uploads/ar/hybrid-framework-in-qtp-components.png)
